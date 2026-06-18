@@ -29,6 +29,14 @@ scene.onOverlapTile(SpriteKind.Player, sprites.dungeon.hazardLava0, function (sp
     tiles.placeOnRandomTile(sprite, sprites.dungeon.doorClosedSouth)
     info.changeLifeBy(-1)
 })
+scene.onOverlapTile(SpriteKind.Player, assets.tile`doorClosedEast`, function (sprite, location) {
+    game.showLongText("Bravo vous passez au Level 2", DialogLayout.Center)
+    tiles.setCurrentTilemap(tilemap`niveau3`)
+    tiles.placeOnRandomTile(sprite, sprites.dungeon.doorClosedSouth)
+})
+scene.onOverlapTile(SpriteKind.Player, assets.tile`doorClosedNorth`, function (sprite, location) {
+    game.gameOver(true)
+})
 controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
     mario.setImage(img`
         . . . . . . . . . . . . . . . . 
@@ -51,11 +59,30 @@ controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
     action = 1
 })
 scene.onOverlapTile(SpriteKind.Player, sprites.dungeon.chestClosed, function (sprite, location) {
-    tiles.setTileAt(location, assets.tile`transparency16`)
+    tiles.setTileAt(location, assets.tile`chestOpen`)
     info.changeCountdownBy(5)
     info.changeScoreBy(10)
 })
-sprites.onOverlap(SpriteKind.Player, SpriteKind.Player, function (sprite, otherSprite) {
+info.onScore(50, function () {
+    tiles.setTileAt(tiles.getTileLocation(7, 15), assets.tile`doorClosedEast`)
+})
+scene.onOverlapTile(SpriteKind.Player, sprites.dungeon.collectibleRedCrystal, function (sprite, location) {
+    tiles.setTileAt(location, assets.tile`transparency16`)
+    info.changeCountdownBy(10)
+    info.changeScoreBy(20)
+})
+sprites.onOverlap(SpriteKind.Projectile, SpriteKind.Enemy, function (sprite, otherSprite) {
+    if (viemort == 1) {
+        sprites.destroy(mort, effects.spray, 500)
+    }
+    if (viemort == 2) {
+        viemort += -1
+    }
+    if (viemort == 3) {
+        viemort += -2
+    }
+})
+sprites.onOverlap(SpriteKind.Player, SpriteKind.Enemy, function (sprite, otherSprite) {
     if (action == 1) {
         sprites.destroy(mort, effects.spray, 500)
         info.changeScoreBy(1)
@@ -65,44 +92,8 @@ sprites.onOverlap(SpriteKind.Player, SpriteKind.Player, function (sprite, otherS
         info.changeLifeBy(-1)
     }
 })
-info.onScore(50, function () {
-    tiles.setTileAt(tiles.getTileLocation(7, 15), assets.tile`transparency16`)
-})
-scene.onOverlapTile(SpriteKind.Player, assets.tile`transparency16`, function (sprite, location) {
-    game.gameOver(true)
-})
-scene.onOverlapTile(SpriteKind.Player, sprites.dungeon.collectibleRedCrystal, function (sprite, location) {
-    tiles.setTileAt(location, assets.tile`transparency16`)
-    info.changeCountdownBy(10)
-    info.changeScoreBy(20)
-})
-sprites.onOverlap(SpriteKind.Projectile, SpriteKind.Enemy, function (sprite, otherSprite) {
-    sprites.destroy(mort, effects.spray, 300)
-})
-sprites.onOverlap(SpriteKind.Player, SpriteKind.Enemy, function (sprite, otherSprite) {
-    info.changeLifeBy(-1)
-    sprites.destroy(mort, effects.spray, 50)
-    mort = sprites.create(img`
-        . . . . . . . . . . . . . . . . 
-        . . . . . . . . . . . . . . . . 
-        . . . . . . . . . . . . . . . . 
-        . . . . . f f f f f . . . . . . 
-        . . . . f f . . . f f . . . . . 
-        . . . f f . . . . . f f . . . . 
-        . . . f . . f . f . . f . . f . 
-        . f . f . . 2 . 2 . . f . f 2 f 
-        f 2 f f . . . . . . . f f 2 f . 
-        . f 2 2 f . . . . . f 2 2 f . . 
-        . . f 2 2 f . f . f 2 2 f . . . 
-        . . . f 2 f . f . f 2 f . . . . 
-        . . . . f f f f f f f . . . . . 
-        . . . f 2 2 f . f 2 2 f . . . . 
-        . . f 2 2 f . . . f 2 2 f . . . 
-        . f 2 2 f . . . . . f 2 2 f . . 
-        `, SpriteKind.Enemy)
-    tiles.placeOnRandomTile(mort, sprites.dungeon.collectibleInsignia)
-})
 let projectile: Sprite = null
+let viemort = 0
 let action = 0
 let mort: Sprite = null
 let mario: Sprite = null
@@ -124,31 +115,35 @@ mario = sprites.create(img`
     . . . . . . 8 8 8 . 8 4 . . . . 
     . . . . . . 8 8 . . 8 8 . . . . 
     `, SpriteKind.Player)
+info.setLife(3)
 mort = sprites.create(img`
     . . . . . . . . . . . . . . . . 
     . . . . . . . . . . . . . . . . 
     . . . . . . . . . . . . . . . . 
-    . . . . . f f f f f . . . . . . 
-    . . . . f f . . . f f . . . . . 
-    . . . f f . . . . . f f . . . . 
-    . . . f . . f . f . . f . . f . 
-    . f . f . . 2 . 2 . . f . f 2 f 
-    f 2 f f . . . . . . . f f 2 f . 
-    . f 2 2 f . . . . . f 2 2 f . . 
-    . . f 2 2 f . f . f 2 2 f . . . 
-    . . . f 2 f . f . f 2 f . . . . 
-    . . . . f f f f f f f . . . . . 
-    . . . f 2 2 f . f 2 2 f . . . . 
-    . . f 2 2 f . . . f 2 2 f . . . 
-    . f 2 2 f . . . . . f 2 2 f . . 
+    . . . . . 9 9 9 9 9 . . . . . . 
+    . . . . 9 1 1 1 1 1 9 . . . . . 
+    . . . 9 1 1 1 1 1 1 1 9 . . . . 
+    . . . 9 1 1 2 1 2 1 1 9 . . 9 . 
+    . 9 . 9 1 1 2 1 2 1 1 9 . 9 2 9 
+    9 2 9 9 1 1 1 1 1 1 1 9 9 2 9 . 
+    . 9 2 9 1 1 1 1 1 1 9 2 2 9 . . 
+    . . 9 2 9 1 1 1 1 9 2 2 9 . . . 
+    . . . 9 2 9 1 1 1 9 2 9 . . . . 
+    . . . 9 9 9 9 9 9 9 9 9 . . . . 
+    . . . 9 2 2 9 . 9 2 2 9 . . . . 
+    . . 9 2 2 9 . . . 9 2 2 9 . . . 
+    . 9 2 2 9 . . . . . 9 2 2 9 . . 
     `, SpriteKind.Enemy)
-tiles.placeOnRandomTile(mort, sprites.dungeon.collectibleInsignia)
 mort.follow(mario)
 controller.moveSprite(mario)
 tiles.setTilemap(tilemap`niveau1`)
 scene.cameraFollowSprite(mario)
 tiles.placeOnRandomTile(mario, sprites.dungeon.doorClosedSouth)
 info.startCountdown(60)
+tiles.placeOnTile(mort, tiles.getTileLocation(3, 9))
+game.onUpdateInterval(2000, function () {
+    mort.setVelocity(randint(-30, 30), randint(-30, 30))
+})
 forever(function () {
     pause(300)
     if (controller.right.isPressed() && controller.A.isPressed()) {

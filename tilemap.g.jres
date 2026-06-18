@@ -4,6 +4,30 @@
         "mimeType": "image/x-mkcd-f4",
         "tilemapTile": true
     },
+    "tile1": {
+        "data": "hwQQABAAAACwuwu7u7u7C+vuu8zM6867S+S7zMzr7rtLRLvMzOvuC0tEu8zM6+4LS0S7zMzr7gtLRLvLzOvuC0tEzbzM6+4LS0TNvMzr7gtLRLvLzOvuC0tEu8zM6+4LS0S7zMzr7gtLRLvMzOvuC0vku8zM6+67S+67zMzrzruwuwu7u7u7Cw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "chestOpen"
+    },
+    "tile2": {
+        "data": "hwQQABAAAADKrM///PzKrNy9z//8/NvN3L3P//z8283cvc///Pzbzdy9z//8/NvNvMvPz//8vMvcvc/P//zbzdy9z8///NvN3L3Pz//8283cvc/P//zbzby7z8///LvLzMzMzMzMzMzc3d3d3d3dzdzd3d3d3d3NvLu7u7u7u8u8u7u7u7u7yw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "doorClosedEast"
+    },
+    "tile3": {
+        "data": "hwQQABAAAADMzMzMzMzMrLvdvN3d293Nu9283d3b3c273by7u7y7q7vd/P//////u93MzMzMzMy73fz//////7vdzMzM/P//u938///PzMy73fz//////7vdzMzMzMzMu938//////+73by7u7y7q7vdvN3d293Nu9283d3b3c3MzMzMzMzMrA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "doorClosedNorth"
+    },
+    "tile4": {
+        "data": "hwQQABAAAADKzMzMzMzMzNzdvd3dy9273N293d3L3bu6u8u7u8vdu///////z927zMzMzMzM3bv//////8/du8zM/P//z927///PzMzM3bv//////8/du8zMzMzMzN27///////P3bu6u8u7u8vdu9zdvd3dy9273N293d3L3bvKzMzMzMzMzA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "doorClosedSouth"
+    },
     "level_0": {
         "id": "level_0",
         "mimeType": "application/mkcd-tilemap",
@@ -97,6 +121,22 @@
         ],
         "displayName": "niveau4"
     },
+    "niveau3": {
+        "id": "niveau3",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxMDAwMTAwMDAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMjAxMDEwMTAxMDEwMDAwMDAwMDAwMDUwMTAxMDAwMDAwMDEwMTAxMDEwMDAwMDQwMDAwMDAwMTAxMDAwMDAwMDAwMTAxMDEwMDAwMDAwMDAwMDAwMDAxMDEwMDAwMDAwMDAxMDEwMTAwMDAwMDAwMDAwMTAxMDEwMDAwMDQwMDAwMDUwMTAwMDAwMDAwMDAwMDAwMDAwNjAwMDAwMDAwMDAwMDAxMDAwMDAwMDAwMTAxMDAwMDA2MDAwMDAwMDAwMDAwMDEwMTAxMDAwMDAwMDEwMTAwMDYwMTAxMDEwMTAxMDEwMTAxMDEwNzA3MDEwMTAxMDEwMTAxMDAwMDAwMDAwMDAxMDEwMDAwMDEwMTAwMDAwMDAxMDAwMDAwMDAwMDAwMDEwMTAwMDAwMTAwMDAwNTAwMDMwMzAzMDMwMzAzMDMwMTAxMDAwMDAxMDEwMDAwMDAwMTAwMDAwMDAwMDAwMDAxMDEwMTAwMDAwMTAxMDAwMTAxMDAwMDAwMDAwMDAwMDEwMTAxMDAwMDAwMDEwMTAxMDAwMDAwMDQwMDAwMDAwMTAxMDEwMTAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAxMDEwMTAxMDEwMTAxMDEwMTAwMDAwMDAwMDAwMDAwMjIyMjIyMjIyMjIyMjIyMDIyMjIwMDAwMDAyMjAwMjAyMjAyMDAwMDIwMDIwMDIwMjIwMDAwMDAyMDAyMDAyMDIyMDAwMDIwMjIwMDAwMDAwMjAwMDAwMDAwMDAwMDAwMDIwMDIwMDIwMDAwMDAwMDIyMDIwMDIyMDAyMjIyMjIyMjAyMjAyMjIyMDIwMDAwMjIwMDIyMDAyMDAwMDAwMDIyMDAwMjAwMDAwMDAwMDAyMjAwMjIwMDIwMDAwMDAwMjIwMjIwMDIyMjAwMDAwMDIyMDIwMDIyMDIwMDAwMDAyMjIyMDAwMDAwMDAwMDAwMjIyMjIyMjIwMjAwMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.dungeon.floorDark0",
+            "sprites.dungeon.doorClosedSouth",
+            "sprites.dungeon.floorDark1",
+            "sprites.dungeon.collectibleInsignia",
+            "sprites.dungeon.chestClosed",
+            "sprites.dungeon.floorDark4",
+            "sprites.dungeon.floorDarkDiamond"
+        ],
+        "displayName": "niveau3"
+    },
     "niveau1": {
         "id": "niveau1",
         "mimeType": "application/mkcd-tilemap",
@@ -118,20 +158,6 @@
             "sprites.jewels.jewel6"
         ],
         "displayName": "niveau1"
-    },
-    "niveau3": {
-        "id": "niveau3",
-        "mimeType": "application/mkcd-tilemap",
-        "data": "MTAxMDAwMTAwMDAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMjAxMDEwMTAxMDEwMDAwMDAwMDAwMDUwMTAxMDAwMDAwMDEwMTAxMDEwMDAwMDQwMDAwMDAwMTAxMDAwMDAwMDAwMTAxMDEwMDAwMDAwMDAwMDAwMDAxMDEwMDAwMDAwMDAxMDEwMTAwMDAwMDAwMDAwMTAxMDEwMDAwMDQwMDAwMDUwMTAwMDAwMDAwMDAwMDAwMDAwMzAwMDAwMDAwMDAwMDAxMDAwMDAwMDAwMTAxMDAwMDAzMDAwMDAwMDAwMDAwMDEwMTAxMDAwMDAwMDEwMTAwMDMwMTAxMDEwMTAxMDEwMTAxMDEwMzAzMDEwMTAxMDEwMTAxMDAwMDAwMDAwMDAxMDEwMDAwMDEwMTAwMDAwMDAxMDAwMDAwMDAwMDAwMDEwMTAwMDAwMTAwMDAwNTAwMDMwMzAzMDMwMzAzMDMwMTAxMDAwMDAxMDEwMDAwMDAwMTAwMDAwMDAwMDAwMDAxMDEwMTAwMDAwMTAxMDAwMTAxMDAwMDAwMDAwMDAwMDEwMTAxMDAwMDAwMDEwMTAxMDAwMDAwMDQwMDAwMDAwMTAxMDEwMTAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAxMDEwMTAxMDEwMTAxMDEwMTAwMDAwMDAwMDAwMDAwMjIyMjIyMjIyMjIyMjIyMDIyMjIwMDAwMDAyMjAwMjAyMjAyMDAwMDIwMDIwMDIwMjIwMDAwMDAyMDAyMDAyMDIyMDAwMDIwMjIwMDAwMDAwMjAwMDAwMDAwMDAwMDAwMDIwMDIwMDIwMDAwMDAwMDIyMDIwMDIyMDAyMjIyMjIyMjAyMjAyMjIyMDIwMDAwMjIwMDIyMDAyMDAwMDAwMDIyMDAwMjAwMDAwMDAwMDAyMjAwMjIwMDIwMDAwMDAwMjIwMjIwMDIyMjAwMDAwMDIyMDIwMDIyMDIwMDAwMDAyMjIyMDAwMDAwMDAwMDAwMjIyMjIyMjIwMjAwMDAwMA==",
-        "tileset": [
-            "myTiles.transparency16",
-            "sprites.dungeon.floorDark0",
-            "sprites.dungeon.doorClosedSouth",
-            "sprites.dungeon.floorDark1",
-            "sprites.dungeon.collectibleInsignia",
-            "sprites.dungeon.chestClosed"
-        ],
-        "displayName": "niveau3"
     },
     "*": {
         "mimeType": "image/x-mkcd-f4",

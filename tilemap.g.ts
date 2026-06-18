@@ -2,6 +2,14 @@
 namespace myTiles {
     //% fixedInstance jres blockIdentity=images._tile
     export const transparency16 = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const tile1 = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const tile2 = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const tile3 = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const tile4 = image.ofBuffer(hex``);
 
     helpers._registerFactory("tilemap", function(name: string) {
         switch(helpers.stringTrim(name)) {
@@ -81,6 +89,25 @@ namespace myTiles {
 . . . . . . . . . . . . . . . . 
 . . . . . . . . . . . . . . . . 
 `, [myTiles.transparency16], TileScale.Sixteen);
+            case "niveau3":
+            case "niveau3":return tiles.createTilemap(hex`1000100001010101010101010101010101010201010101010000000000050101000000010101010000040000000101000000000101010000000000000001010000000001010100000000000101010000040000050100000000000000000600000000000001000000000101000006000000000000010101000000010100060101010101010101010707010101010101000000000001010000010100000001000000000000010100000100000500030303030303030101000001010000000100000000000001010100000101000101000000000000010101000000010101000000040000000101010100000000000000000000000001010101010101010100000000000000`, img`
+2 2 2 2 2 2 2 2 2 2 2 2 2 2 . 2 
+2 2 2 2 . . . . . . 2 2 . . . 2 
+2 2 2 . . . . . . 2 2 . . . . 2 
+2 2 . . . . . . . 2 2 . . . . 2 
+2 2 . . . . . 2 2 2 . . . . . . 
+2 . . . . . . . . . . . . . . . 
+2 . . . . 2 2 . . . . . . . . . 
+2 2 2 . . . 2 2 . . 2 2 2 2 2 2 
+2 2 2 . . 2 2 2 2 2 2 . . . . . 
+2 2 . . 2 2 . . . 2 . . . . . . 
+2 2 . . 2 . . . . . . . . . . . 
+2 2 . . 2 2 . . . 2 . . . . . . 
+2 2 2 . . 2 2 . 2 2 . . . . . . 
+2 2 2 . . . 2 2 2 . . . . . . . 
+2 2 2 2 . . . . . . . . . . . . 
+2 2 2 2 2 2 2 2 2 . . . . . . . 
+`, [myTiles.transparency16,sprites.dungeon.floorDark0,sprites.dungeon.doorClosedSouth,sprites.dungeon.floorDark1,sprites.dungeon.collectibleInsignia,sprites.dungeon.chestClosed,sprites.dungeon.floorDark4,sprites.dungeon.floorDarkDiamond], TileScale.Sixteen);
             case "niveau1":
             case "niveau1":return tiles.createTilemap(hex`10001000060106010106010106010101000a0001060601010106010106040404040000010101060606010606040400000404060601060404060101080800000000040406010404000906080000000000000004010404000000040000070808080000040404000000000000080808000000000b040300000000000b03030000000b0b0b030300000000000303000000000b0b00030300000c000003030000030000000003030000000000030000030300030000030300000d00000300000307000300000303030300000303000000000003000003030303030303000000000000030000030300000000030303030200000000000303000000000000000303030302020503`, img`
 2 2 2 2 . . . . . . . . . . . 2 
@@ -100,25 +127,6 @@ namespace myTiles {
 2 . . . . 2 2 2 2 2 . . . . . 2 
 2 . . . . . . . 2 2 2 2 2 2 . 2 
 `, [myTiles.transparency16,sprites.castle.tileGrass2,sprites.builtin.forestTiles12,sprites.builtin.forestTiles8,sprites.builtin.forestTiles4,sprites.dungeon.doorClosedSouth,sprites.castle.tileGrass1,sprites.dungeon.chestClosed,sprites.builtin.forestTiles3,sprites.builtin.forestTiles0,sprites.dungeon.collectibleRedCrystal,sprites.dungeon.hazardLava0,sprites.dungeon.collectibleInsignia,sprites.jewels.jewel6], TileScale.Sixteen);
-            case "niveau3":
-            case "niveau3":return tiles.createTilemap(hex`1000100001010101010101010101010101010201010101010000000000050101000000010101010000040000000101000000000101010000000000000001010000000001010100000000000101010000040000050100000000000000000300000000000001000000000101000003000000000000010101000000010100030101010101010101010303010101010101000000000001010000010100000001000000000000010100000100000500030303030303030101000001010000000100000000000001010100000101000101000000000000010101000000010101000000040000000101010100000000000000000000000001010101010101010100000000000000`, img`
-2 2 2 2 2 2 2 2 2 2 2 2 2 2 . 2 
-2 2 2 2 . . . . . . 2 2 . . . 2 
-2 2 2 . . . . . . 2 2 . . . . 2 
-2 2 . . . . . . . 2 2 . . . . 2 
-2 2 . . . . . 2 2 2 . . . . . . 
-2 . . . . . . . . . . . . . . . 
-2 . . . . 2 2 . . . . . . . . . 
-2 2 2 . . . 2 2 . . 2 2 2 2 2 2 
-2 2 2 . . 2 2 2 2 2 2 . . . . . 
-2 2 . . 2 2 . . . 2 . . . . . . 
-2 2 . . 2 . . . . . . . . . . . 
-2 2 . . 2 2 . . . 2 . . . . . . 
-2 2 2 . . 2 2 . 2 2 . . . . . . 
-2 2 2 . . . 2 2 2 . . . . . . . 
-2 2 2 2 . . . . . . . . . . . . 
-2 2 2 2 2 2 2 2 2 . . . . . . . 
-`, [myTiles.transparency16,sprites.dungeon.floorDark0,sprites.dungeon.doorClosedSouth,sprites.dungeon.floorDark1,sprites.dungeon.collectibleInsignia,sprites.dungeon.chestClosed], TileScale.Sixteen);
         }
         return null;
     })
@@ -126,6 +134,14 @@ namespace myTiles {
     helpers._registerFactory("tile", function(name: string) {
         switch(helpers.stringTrim(name)) {
             case "transparency16":return transparency16;
+            case "chestOpen":
+            case "tile1":return tile1;
+            case "doorClosedEast":
+            case "tile2":return tile2;
+            case "doorClosedNorth":
+            case "tile3":return tile3;
+            case "doorClosedSouth":
+            case "tile4":return tile4;
         }
         return null;
     })
