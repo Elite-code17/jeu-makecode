@@ -32,7 +32,75 @@ scene.onOverlapTile(SpriteKind.Player, sprites.dungeon.hazardLava0, function (sp
 scene.onOverlapTile(SpriteKind.Player, assets.tile`doorClosedEast`, function (sprite, location) {
     game.showLongText("Bravo vous passez au Level 2", DialogLayout.Center)
     tiles.setCurrentTilemap(tilemap`niveau3`)
+    viemort = 3
     tiles.placeOnRandomTile(sprite, sprites.dungeon.doorClosedSouth)
+    mort2 = sprites.create(img`
+        . . . . . . . . . . . . . . . . 
+        . . . . . f f f f f . . . . . . 
+        . . . . f f 5 5 5 f f . . . . . 
+        . . . f f 5 5 5 5 5 f f . . . . 
+        . . f f 5 5 5 5 5 5 5 f f . . . 
+        . . f 5 5 5 5 5 f 2 5 5 f . . . 
+        . d d d d d 5 5 2 2 5 5 f . . . 
+        . d d d d d d 5 5 5 5 5 f . . . 
+        . d d d d d d 5 5 5 5 f f . . . 
+        . . . f f 5 5 5 5 5 f f . . 2 . 
+        . . . . f f 5 5 5 f f . . . 2 2 
+        . . . . . f f f f f . . . 2 2 2 
+        . . . . . f 5 5 5 f . f f f f 2 
+        . . . . . f 5 5 5 f f f 5 5 f . 
+        . . . . . f f 5 5 5 5 5 5 5 f . 
+        . . . . . . f f f f f f f f f . 
+        `, SpriteKind.Enemy)
+    mort2.follow(mario)
+    tiles.placeOnTile(mort2, tiles.getTileLocation(12, 4))
+    mort3 = sprites.create(img`
+        . . f f f . . . . . . . . f f f 
+        . f f c c . . . . . . f c b b c 
+        f f c c . . . . . . f c b b c . 
+        f c f c . . . . . . f b c c c . 
+        f f f c c . c c . f c b b c c . 
+        f f c 3 c c 3 c c f b c b b c . 
+        f f b 3 b c 3 b c f b c c b c . 
+        . c 1 b b b 1 b c b b c c c . . 
+        . c 1 b b b 1 b b c c c c . . . 
+        c b b b b b b b b b c c . . . . 
+        c b 1 f f 1 c b b b b f . . . . 
+        f f 1 f f 1 f b b b b f c . . . 
+        f f 2 2 2 2 f b b b b f c c . . 
+        . f 2 2 2 2 b b b b c f . . . . 
+        . . f b b b b b b c f . . . . . 
+        . . . f f f f f f f . . . . . . 
+        `, SpriteKind.Enemy)
+    mort3.follow(mario)
+    tiles.placeOnTile(mort3, tiles.getTileLocation(5, 2))
+    mort4 = sprites.create(img`
+        ........................
+        ............cc..........
+        ............ccc.........
+        ........cc..ccccccc.....
+        ........ccccc555555cc...
+        ........ccb5555555555c..
+        .....cc..b555555555555c.
+        .....cccb555555ff155555c
+        ......cb55555555ff55d55c
+        ......b5555555555555555c
+        ...cc.b555dd5555bb13bbc.
+        ...cccd55ddddd555b3335c.
+        ....ccdd5ddddddd55b335c.
+        .....bddddb55bdddd5555c.
+        ..cccdddddb55bbbbbcccc..
+        .ccccddddddb5555cbcccc..
+        .cdccdddddddc555cbc55c..
+        .cdddddddddddcccbbc5c...
+        .cbddddddd55dbbbbccc....
+        .ccbdddddd555dbbbcbc....
+        ..cccddbbbd555bbccc.....
+        ....ccbbbbbd555cc.......
+        ......ccccbddddbc.......
+        ..........cd5555dc......
+        `, SpriteKind.Enemy)
+    tiles.placeOnTile(mort4, tiles.getTileLocation(12, 13))
 })
 scene.onOverlapTile(SpriteKind.Player, assets.tile`doorClosedNorth`, function (sprite, location) {
     game.gameOver(true)
@@ -41,6 +109,9 @@ scene.onOverlapTile(SpriteKind.Player, sprites.dungeon.chestClosed, function (sp
     tiles.setTileAt(location, assets.tile`chestOpen`)
     info.changeCountdownBy(5)
     info.changeScoreBy(10)
+})
+info.onScore(80, function () {
+    tiles.setTileAt(tiles.getTileLocation(13, 8), assets.tile`doorClosedNorth`)
 })
 controller.B.onEvent(ControllerButtonEvent.Pressed, function () {
     mario.setImage(img`
@@ -93,6 +164,9 @@ sprites.onOverlap(SpriteKind.Player, SpriteKind.Enemy, function (sprite, otherSp
     }
 })
 let projectile: Sprite = null
+let mort4: Sprite = null
+let mort3: Sprite = null
+let mort2: Sprite = null
 let action = 0
 let viemort = 0
 let mort: Sprite = null

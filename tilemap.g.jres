@@ -121,22 +121,6 @@
         ],
         "displayName": "niveau4"
     },
-    "niveau3": {
-        "id": "niveau3",
-        "mimeType": "application/mkcd-tilemap",
-        "data": "MTAxMDAwMTAwMDAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMjAxMDEwMTAxMDEwMDAwMDAwMDAwMDUwMTAxMDAwMDAwMDEwMTAxMDEwMDAwMDQwMDAwMDAwMTAxMDAwMDAwMDAwMTAxMDEwMDAwMDAwMDAwMDAwMDAxMDEwMDAwMDAwMDAxMDEwMTAwMDAwMDAwMDAwMTAxMDEwMDAwMDQwMDAwMDUwMTAwMDAwMDAwMDAwMDAwMDAwNjAwMDAwMDAwMDAwMDAxMDAwMDAwMDAwMTAxMDAwMDA2MDAwMDAwMDAwMDAwMDEwMTAxMDAwMDAwMDEwMTAwMDYwMTAxMDEwMTAxMDEwMTAxMDEwNzA3MDEwMTAxMDEwMTAxMDAwMDAwMDAwMDAxMDEwMDAwMDEwMTAwMDAwMDAxMDAwMDAwMDAwMDAwMDEwMTAwMDAwMTAwMDAwNTAwMDMwMzAzMDMwMzAzMDMwMTAxMDAwMDAxMDEwMDAwMDAwMTAwMDAwMDAwMDAwMDAxMDEwMTAwMDAwMTAxMDAwMTAxMDAwMDAwMDAwMDAwMDEwMTAxMDAwMDAwMDEwMTAxMDAwMDAwMDQwMDAwMDAwMTAxMDEwMTAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAxMDEwMTAxMDEwMTAxMDEwMTAwMDAwMDAwMDAwMDAwMjIyMjIyMjIyMjIyMjIyMDIyMjIwMDAwMDAyMjAwMjAyMjAyMDAwMDIwMDIwMDIwMjIwMDAwMDAyMDAyMDAyMDIyMDAwMDIwMjIwMDAwMDAwMjAwMDAwMDAwMDAwMDAwMDIwMDIwMDIwMDAwMDAwMDIyMDIwMDIyMDAyMjIyMjIyMjAyMjAyMjIyMDIwMDAwMjIwMDIyMDAyMDAwMDAwMDIyMDAwMjAwMDAwMDAwMDAyMjAwMjIwMDIwMDAwMDAwMjIwMjIwMDIyMjAwMDAwMDIyMDIwMDIyMDIwMDAwMDAyMjIyMDAwMDAwMDAwMDAwMjIyMjIyMjIwMjAwMDAwMA==",
-        "tileset": [
-            "myTiles.transparency16",
-            "sprites.dungeon.floorDark0",
-            "sprites.dungeon.doorClosedSouth",
-            "sprites.dungeon.floorDark1",
-            "sprites.dungeon.collectibleInsignia",
-            "sprites.dungeon.chestClosed",
-            "sprites.dungeon.floorDark4",
-            "sprites.dungeon.floorDarkDiamond"
-        ],
-        "displayName": "niveau3"
-    },
     "niveau1": {
         "id": "niveau1",
         "mimeType": "application/mkcd-tilemap",
@@ -175,6 +159,34 @@
             "sprites.dungeon.darkGroundNorthEast0"
         ],
         "displayName": "niveau1"
+    },
+    "niveau3": {
+        "id": "niveau3",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxMDAwMTAwMDAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMjAxMDEwMTAxMDEwOTBkMGQwZDBhMDUwMTAxMDkwZDBhMDEwMTAxMDEwOTEzMDQxMzEyMGUwMTAxMDkxMTEwMGUwMTAxMDEwOTEzMTAxMDEyMGMwYzAxMDExMTExMTMwZTAxMDEwMTBmMTAxMTEzMTAwMTAxMDEwOTExMDQxMDEzMDUwMTA5MTExMDEwMGMwYzBkMGQwNjExMTAxMTEwMTEwZTAxMGIxMTEwMTEwMTAxMGIxMzA2MGMwYzBjMGMwYzA4MDEwMTAxMTExMDA4MDEwMTBiMDYwMTAxMDEwMTAxMDEwMTAxMDEwNzA3MDEwMTAxMDEwMTAxMDkwZDBkMGQwYTAxMDEwOTBlMDEwMTA5MGQwYTAxMDkxMTExMTAxMzBlMDEwMTBmMGUwMTA5MTIwNTExMDMwMzAzMDMwMzAzMDMwMTAxMGIwZTAxMDEwYjExMDgwMTBmMTExMDExMTMwZTAxMDEwMTBmMGEwMTAxMDgwMTAxMGYxMjEzMTAxMzBlMDEwMTAxMGIxMDBhMDEwMTAxMDkxMTEwMDQxMDExMGUwMTAxMDEwMTBiMGMwYzBjMGMxMTEwMTAxMjEzMTEwZTAxMDEwMTAxMDEwMTAxMDEwMTBiMGMwYzBjMGMwYzA4MjIyMjIyMjIyMjIyMjIyMDIyMjIwMDAwMDAyMjAwMjAyMjAyMDAwMDIwMDIwMDIwMjIwMDAwMDAyMDAyMDAyMDIyMDAwMDIwMjIwMDAwMDAwMjAwMDAwMDAwMDAwMDAwMDIwMDIwMDIwMDAwMDAwMDIyMDIwMDIyMDAyMjIyMjIyMjAyMjAyMjIyMDIwMDAwMjIwMDIyMDAyMDAwMDAwMDIyMDAwMjAwMDAwMDAwMDAyMjAwMjIwMDIwMDAwMDAwMjIwMjIwMDIyMjAwMDAwMDIyMDIwMDIyMDIwMDAwMDAyMjIyMDAwMDAwMDAwMDAwMjIyMjIyMjIwMjAwMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.dungeon.floorDark0",
+            "sprites.dungeon.doorClosedSouth",
+            "sprites.dungeon.floorDark1",
+            "sprites.dungeon.collectibleInsignia",
+            "sprites.dungeon.chestClosed",
+            "sprites.dungeon.floorDark4",
+            "sprites.dungeon.floorDarkDiamond",
+            "sprites.dungeon.greenOuterSouthWest",
+            "sprites.dungeon.greenOuterNorthWest",
+            "sprites.dungeon.greenOuterNorthEast",
+            "sprites.dungeon.greenOuterSouthEast",
+            "sprites.dungeon.greenOuterSouth0",
+            "sprites.dungeon.greenOuterNorth0",
+            "sprites.dungeon.greenOuterEast0",
+            "sprites.dungeon.greenOuterWest1",
+            "sprites.dungeon.greenInnerSouthWest",
+            "sprites.dungeon.greenInnerSouthEast",
+            "sprites.dungeon.greenInnerNorthWest",
+            "sprites.dungeon.greenInnerNorthEast"
+        ],
+        "displayName": "niveau3"
     },
     "*": {
         "mimeType": "image/x-mkcd-f4",
