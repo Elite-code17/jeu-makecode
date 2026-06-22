@@ -140,7 +140,7 @@
     "niveau1": {
         "id": "niveau1",
         "mimeType": "application/mkcd-tilemap",
-        "data": "MTAxMDAwMTAwMDA2MDEwNjAxMDEwNjAxMDEwNjAxMDEwMTAwMGEwMDAxMDYwNjAxMDEwMTA2MDEwMTA2MDQwNDA0MDQwMDAwMDEwMTAxMDYwNjA2MDEwNjA2MDQwNDAwMDAwNDA0MDYwNjAxMDYwNDA0MDYwMTAxMDgwODAwMDAwMDAwMDQwNDA2MDEwNDA0MDAwOTA2MDgwMDAwMDAwMDAwMDAwMDA0MDEwNDA0MDAwMDAwMDQwMDAwMDcwODA4MDgwMDAwMDQwNDA0MDAwMDAwMDAwMDAwMDgwODA4MDAwMDAwMDAwYjA0MDMwMDAwMDAwMDAwMGIwMzAzMDAwMDAwMGIwYjBiMDMwMzAwMDAwMDAwMDAwMzAzMDAwMDAwMDAwYjBiMDAwMzAzMDAwMDBjMDAwMDAzMDMwMDAwMDMwMDAwMDAwMDAzMDMwMDAwMDAwMDAwMDMwMDAwMDMwMzAwMDMwMDAwMDMwMzAwMDAwZDAwMDAwMzAwMDAwMzA3MDAwMzAwMDAwMzAzMDMwMzAwMDAwMzAzMDAwMDAwMDAwMDAzMDAwMDAzMDMwMzAzMDMwMzAzMDAwMDAwMDAwMDAwMDMwMDAwMDMwMzAwMDAwMDAwMDMwMzAzMDMwMjAwMDAwMDAwMDAwMzAzMDAwMDAwMDAwMDAwMDAwMzAzMDMwMzAyMDIwNTAzMjIyMjAwMDAwMDAwMDAyMDIyMDIyMDIyMjIyMjAwMjAyMjAyMjIyMjIyMDAyMDIyMjIwMjIyMjIwMjAwMjAyMjIyMDIyMjAyMDAwMDAwMjIyMjAwMjAwMDIwMjIwMDIyMDIwMDAwMjAyMjAwMDAyMDAyMDAyMDIwMDIwMDAwMjAwMjAwMDAyMjAwMDAwMDIwMDIwMDAwMjIwMDAyMDAyMDAyMDAwMDAyMjAwMjIyMjIwMjAwMDAwMjIwMDAwMjIwMjIwMjIwMDIwMDAwMDIyMDIyMjIyMDAwMDAwMDAyMjAwMjAwMjAyMjIyMDAwMDIwMDIwMDAwMDAyMjIyMjIyMA==",
+        "data": "MTAxMDAwMTAwMDA2MDEwNjAxMDEwNjAxMDEwNjAxMDEwMTAwMGEwMDAxMDYwNjAxMDEwMTA2MDEwMTA2MDQwNDA0MDQwMDAwMDEwMTAxMDYwNjA2MDEwNjA2MDQwNDBlMGYwNDA0MDYwNjAxMDYwNDA0MDYwMTAxMDgwODBlMTUxNTBmMDQwNDA2MDEwNDA0MGUwOTA2MDgwZTExMTExMTExMTUwZjA5MDEwNDA0MGUxNTBmMDQwZTEyMDcwODA4MDgxMDEzMDQwNDA0MGUxNTE1MTUxNDEyMDgwODA4MGUxNDE1MTUwYjA0MDMxOTE4MTgxODE4MGIwMzAzMWMxODE4MGIwYjBiMDMwMzE5MTgxODE4MTcwMzAzMWMxODFhMTgwYjBiMTcwMzAzMTkxODBjMTgxNzAzMDMxOTE2MDMxOTFhMTgxNzAzMDMxOTE4MTgxODE3MDMxYzE3MDMwMzE5MDMxOTE3MDMwMzFiMWEwZDE4MTYwMzE5MTcwMzA3MTkwMzE5MTcwMzAzMDMwMzFhMWEwMzAzMTkxODFkMWQxNzAzMTkxNzAzMDMwMzAzMDMwMzAzMWMxYTFhMWExODE3MDMxOTE3MDMwMzFjMWQxZDFlMDMwMzAzMDMwMjFiMWExYTFhMTYwMzAzMWExYTFhMWExYTFhMWEwMzAzMDMwMzAyMDIwNTAzMjIyMjAwMDAwMDAwMDAyMDIyMDIyMDIyMjIyMjAwMjAyMjAyMjIyMjIyMDAyMDIyMjIwMjIyMjIwMjAwMjAyMjIyMDIyMjAyMDAwMDAwMjIyMjAwMjAwMDIwMjIwMDIyMDIwMDAwMjAyMjAwMDAyMDAyMDAyMDIwMDIwMDAwMjAwMjAwMDAyMjAwMDAwMDIwMDIwMDAwMjIwMDAyMDAyMDAyMDAwMDAyMjAwMjIyMjIwMjAwMDAwMjIwMDAwMjIwMjIwMjIwMDIwMDAwMDIyMDIyMjIyMDAwMDAwMDAyMjAwMjAwMjAyMjIyMDAwMDIwMDIwMDAwMDAyMjIyMjIyMA==",
         "tileset": [
             "myTiles.transparency16",
             "sprites.castle.tileGrass2",
@@ -155,7 +155,24 @@
             "sprites.dungeon.collectibleRedCrystal",
             "sprites.dungeon.hazardLava0",
             "sprites.dungeon.collectibleInsignia",
-            "sprites.jewels.jewel6"
+            "sprites.jewels.jewel6",
+            "sprites.castle.tilePath1",
+            "sprites.castle.tilePath3",
+            "sprites.castle.tilePath4",
+            "sprites.castle.tilePath8",
+            "sprites.castle.tilePath9",
+            "sprites.castle.tilePath6",
+            "sprites.castle.tilePath2",
+            "sprites.castle.tilePath5",
+            "sprites.dungeon.darkGroundSouthEast0",
+            "sprites.dungeon.darkGroundEast",
+            "sprites.dungeon.darkGroundCenter",
+            "sprites.dungeon.darkGroundWest",
+            "sprites.dungeon.darkGroundSouth",
+            "sprites.dungeon.darkGroundSouthWest0",
+            "sprites.dungeon.darkGroundNorthWest0",
+            "sprites.dungeon.darkGroundNorth",
+            "sprites.dungeon.darkGroundNorthEast0"
         ],
         "displayName": "niveau1"
     },

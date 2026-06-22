@@ -109,7 +109,7 @@ namespace myTiles {
 2 2 2 2 2 2 2 2 2 . . . . . . . 
 `, [myTiles.transparency16,sprites.dungeon.floorDark0,sprites.dungeon.doorClosedSouth,sprites.dungeon.floorDark1,sprites.dungeon.collectibleInsignia,sprites.dungeon.chestClosed,sprites.dungeon.floorDark4,sprites.dungeon.floorDarkDiamond], TileScale.Sixteen);
             case "niveau1":
-            case "niveau1":return tiles.createTilemap(hex`10001000060106010106010106010101000a0001060601010106010106040404040000010101060606010606040400000404060601060404060101080800000000040406010404000906080000000000000004010404000000040000070808080000040404000000000000080808000000000b040300000000000b03030000000b0b0b030300000000000303000000000b0b00030300000c000003030000030000000003030000000000030000030300030000030300000d00000300000307000300000303030300000303000000000003000003030303030303000000000000030000030300000000030303030200000000000303000000000000000303030302020503`, img`
+            case "niveau1":return tiles.createTilemap(hex`10001000060106010106010106010101000a000106060101010601010604040404000001010106060601060604040e0f040406060106040406010108080e15150f0404060104040e0906080e11111111150f090104040e150f040e120708080810130404040e15151514120808080e1415150b040319181818180b03031c18180b0b0b0303191818181703031c181a180b0b17030319180c18170303191603191a181703031918181817031c1703031903191703031b1a0d1816031917030719031917030303031a1a030319181d1d17031917030303030303031c1a1a1a181703191703031c1d1d1e03030303021b1a1a1a1603031a1a1a1a1a1a1a0303030302020503`, img`
 2 2 2 2 . . . . . . . . . . . 2 
 2 2 2 . . 2 2 2 2 2 2 2 . . . 2 
 2 2 2 . 2 2 2 2 2 2 . . . 2 2 2 
@@ -126,7 +126,7 @@ namespace myTiles {
 2 2 2 2 . 2 . . . . . . 2 . . 2 
 2 . . . . 2 2 2 2 2 . . . . . 2 
 2 . . . . . . . 2 2 2 2 2 2 . 2 
-`, [myTiles.transparency16,sprites.castle.tileGrass2,sprites.builtin.forestTiles12,sprites.builtin.forestTiles8,sprites.builtin.forestTiles4,sprites.dungeon.doorClosedSouth,sprites.castle.tileGrass1,sprites.dungeon.chestClosed,sprites.builtin.forestTiles3,sprites.builtin.forestTiles0,sprites.dungeon.collectibleRedCrystal,sprites.dungeon.hazardLava0,sprites.dungeon.collectibleInsignia,sprites.jewels.jewel6], TileScale.Sixteen);
+`, [myTiles.transparency16,sprites.castle.tileGrass2,sprites.builtin.forestTiles12,sprites.builtin.forestTiles8,sprites.builtin.forestTiles4,sprites.dungeon.doorClosedSouth,sprites.castle.tileGrass1,sprites.dungeon.chestClosed,sprites.builtin.forestTiles3,sprites.builtin.forestTiles0,sprites.dungeon.collectibleRedCrystal,sprites.dungeon.hazardLava0,sprites.dungeon.collectibleInsignia,sprites.jewels.jewel6,sprites.castle.tilePath1,sprites.castle.tilePath3,sprites.castle.tilePath4,sprites.castle.tilePath8,sprites.castle.tilePath9,sprites.castle.tilePath6,sprites.castle.tilePath2,sprites.castle.tilePath5,sprites.dungeon.darkGroundSouthEast0,sprites.dungeon.darkGroundEast,sprites.dungeon.darkGroundCenter,sprites.dungeon.darkGroundWest,sprites.dungeon.darkGroundSouth,sprites.dungeon.darkGroundSouthWest0,sprites.dungeon.darkGroundNorthWest0,sprites.dungeon.darkGroundNorth,sprites.dungeon.darkGroundNorthEast0], TileScale.Sixteen);
         }
         return null;
     })
